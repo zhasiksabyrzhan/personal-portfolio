@@ -15,27 +15,35 @@
     <link rel="stylesheet" href="./styles/main.css" />
   </head>
   <body>
-    <header>
-      <a href="./index.html">
-        <img src="./octopus.png" alt="Octopus" width="32" height="32" />
-        <span>Sabyrzhan Zhaslanuly</span>
-      </a>
-      <nav>
-        <ul>
-          <li>
-            <a href="./index.html">Homepage</a>
-          </li>
-          <li>
-            <a href="./projects.html">Projects</a>
-          </li>
-          <li>
-            <a href="./articles.html">Articles</a>
-          </li>
-          <li>
-            <a href="./contact.html">Contact</a>
-          </li>
-        </ul>
-      </nav>
+    <header class="header">
+      <div class="header__container container">
+        <a class="header__logo" href="./index.html">
+          <img
+            class="header__logo-image"
+            src="./octopus.png"
+            alt="Octopus"
+            width="32"
+            height="32"
+          />
+          <span class="header__logo-name">Sabyrzhan Zhaslanuly</span>
+        </a>
+        <nav class="header__menu">
+          <ul class="header__menu-list">
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="./index.html">Home</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link is-active" href="./projects.html">Projects</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="./articles.html">Articles</a>
+            </li>
+            <li class="header__menu-item">
+              <a class="header__menu-link" href="./contact.html">Contact</a>
+            </li>
+          </ul>
+        </nav>
+      </div>
     </header>
     <main>
       <h1>Projects</h1>
