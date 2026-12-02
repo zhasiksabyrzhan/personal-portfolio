@@ -1,4 +1,8 @@
 :root {
+  --font-family-base: 'Chiron GoRound TC';
+
   --container-width: 1200px;
   --container-padding-x: 20px;
+
+  --transition-duration: 0.2s;
 }
