@@ -23,8 +23,6 @@ a {
   }
 }
 
-@media (max-width: 640px) {
-  body {
-    font-size: 14px;
-  }
+h1 {
+  font-size: clamp(28px, 5.33vw, 64px);
 }

@@ -5,11 +5,23 @@
   padding-block: 100px;
 }
 
-.hero__title {
-  font-size: 64px;
-}
-
 .hero__description {
   font-size: 20px;
   color: dimgrey;
+}
+
+@media (max-width: 768px) {
+  .hero__container {
+    padding-block: 60px;
+  }
+}
+
+@media (max-width: 640px) {
+  .hero__container {
+    padding-block: 30px;
+  }
+
+  .hero__description {
+    font-size: 16px;
+  }
 }
