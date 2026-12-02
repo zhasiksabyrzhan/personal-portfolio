@@ -1,0 +1,27 @@
+.header__container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-block: 20px;
+}
+
+.header__logo {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.header__logo-name {
+  font-size: 20px;
+}
+
+.header__menu-list {
+  display: flex;
+  align-items: center;
+  column-gap: 10px;
+}
+
+.header__menu-item:not(:last-child)::after {
+  content: '/';
+  margin-left: 10px;
+}
