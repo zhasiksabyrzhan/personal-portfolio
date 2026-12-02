@@ -1,6 +1,9 @@
-@import url('https://fonts.googleapis.com/css2?family=Chiron+GoRound+TC:wght@200..900&display=swap');
+@import './base/fonts.css';
 @import './base/normalize.css';
+@import './base/variables.css';
+@import './base/utils.css';
+@import './base/globals.css';
 
-body {
-  font-family: 'Chiron GoRound TC', sans-serif;
-}
+@import './sections/header.css';
+
+
