@@ -1,0 +1,15 @@
+.hero__container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-block: 100px;
+}
+
+.hero__title {
+  font-size: 64px;
+}
+
+.hero__description {
+  font-size: 20px;
+  color: dimgrey;
+}
